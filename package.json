@@ -1,0 +1,21 @@
+{
+  "name": "obsidian-gtasks-dayplanner",
+  "version": "0.1.0",
+  "description": "Google Tasks → today's sidebar view and (optionally) Day Planner section of the daily note",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "test": "node esbuild.config.mjs test && node --test test-dist/*.test.mjs",
+    "install-vault": "node scripts/install.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "esbuild": "^0.24.2",
+    "obsidian": "^1.14.4",
+    "tslib": "^2.9.1",
+    "typescript": "^5.9.3"
+  }
+}

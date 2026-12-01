@@ -1,0 +1,11 @@
+.gtdp-view { padding: 8px 12px; }
+.gtdp-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.gtdp-head h4 { margin: 4px 0; }
+.gtdp-btns { display: flex; gap: 2px; }
+.gtdp-error { color: var(--text-error); font-size: var(--font-ui-small); margin: 6px 0; }
+.gtdp-empty, .gtdp-foot { color: var(--text-muted); font-size: var(--font-ui-small); margin: 8px 0; }
+.gtdp-group { margin-top: 10px; }
+.gtdp-list { font-size: var(--font-ui-small); font-weight: 600; color: var(--text-muted); }
+.gtdp-group ul { padding-left: 0; margin: 4px 0; list-style: none; }
+.gtdp-group li { display: flex; align-items: flex-start; gap: 6px; padding: 2px 0; }
+.gtdp-done { color: var(--text-faint); text-decoration: line-through; }

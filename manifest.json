@@ -1,0 +1,9 @@
+{
+	"id": "gtasks-dayplanner",
+	"name": "Google Tasks → Day Planner",
+	"version": "0.1.0",
+	"minAppVersion": "1.6.0",
+	"description": "오늘 날짜 Google Tasks를 사이드 패널과 (옵션) 데일리 노트 Day planner 섹션에 동기화한다.",
+	"author": "jh.han",
+	"isDesktopOnly": false
+}
